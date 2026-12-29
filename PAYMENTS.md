@@ -28,4 +28,4 @@ After PR merge, or the agreed acceptance for standalone work:
 2. Title the request with the bounty name. Include PR/report, issue, tier, role and payout address.
 3. Await GoodDollar team approval.
 
-Partial rewards, rejected submissions, disputes and exceptional cases are decided case by case by the maintainers [TO CONFIRM]. The operator is the recipient/requester, including agent-assisted work. Never infer an unspecified standalone reward or approve your own payment.
+Partial rewards, rejected submissions, disputes and exceptional cases are decided case by case by the GoodDollar team. The operator is the recipient/requester, including agent-assisted work. Never infer an unspecified standalone reward or approve your own payment.
