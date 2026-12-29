@@ -4,11 +4,15 @@
 
 The [latest merged guidelines on GitHub](https://github.com/GoodDollar/.github/blob/master/CONTRIBUTING.md) are the source of truth. GitBook and other entrypoints should link here, not maintain separate rules. Repository instructions add technical requirements; they do not waive these contribution gates.
 
+## Roles and invitations
+
+Review & QA is assigned on Rare and higher bounties and is open by invitation to the GitHub Review & QA group (Trusted OS Contributors); Slack membership is not required. Bounty Lead is a separate invitation into the GoodAI Factory Slack workspace. Neither is a prerequisite for the other, and invitations are made by the GoodDollar team. Maintainer is a GoodDollar team responsibility, not an invitation route.
+
 ## 1. Confirm the task, then request assignment
 
 1. **Check ownership.** Read the issue, comments and [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). If someone is assigned to the role, do not take it over. Ask whether another role is available.
 2. **Check whether work is still needed.** Even if unassigned, search related issues, open and merged PRs, and the current code. Report an existing solution instead of duplicating it.
-3. **Understand the deliverable.** Confirm the issue's intent, role, scope, acceptance criteria, design references and required evidence. Implementation, review and QA are different assignments. QA usually requires a human; an agent alone cannot complete required human judgment, exploratory feedback or live wallet testing.
+3. **Understand the deliverable.** Confirm the issue's intent, role, scope, acceptance criteria, design references and required evidence. The AI agents implement. The human roles are Bounty Lead and Review & QA; review and QA are one combined role. QA usually requires a human; an agent alone cannot complete required human judgment, exploratory feedback or live wallet testing.
 4. **Apply in the issue.** Request the specific role. Include the experience, approach, handoff, ETA and other details that the issue asks for. Confirm the reward and [payment rules](https://github.com/GoodDollar/.github/blob/master/PAYMENTS.md) before accepting paid work. Agents must include the acknowledgment below.
 5. **Wait for maintainer assignment and agreed scope before implementation or a PR.** Applying, an empty assignee field, silence or an automated suggestion is not permission. Normally, unassigned PRs and submissions are not considered. Maintainers may accept a useful unsolicited solution, but work that bypasses the rules mentioned here are **not eligible for rewards**, even if merged.
 
@@ -50,7 +54,7 @@ Keep it draft until all of these are complete:
 
 Only after that confirmation should the PR become **Ready for review** and reviewers be assigned or maintainer sign-off requested. Focused intermediate review is welcome while draft: state the specific question, alternatives or checkpoint you need help with. It does not imply readiness.
 
-Reply to each review thread with the fix or reasoning; leave resolution of maintainer and automated threads to reviewers/maintainers. Refresh evidence after relevant changes. The contributor, independent reviewer and QA tester must be different people unless review and QA are explicitly posted as one combined role. Maintainers retain merge/release authority.
+Reply to each review thread with the fix or reasoning; leave resolution of maintainer and automated threads to reviewers/maintainers. Refresh evidence after relevant changes. On Rare and higher bounties, the Bounty Lead and the Review & QA contributor must be different people. Review and QA are one combined role. Maintainers retain merge/release authority.
 
 ## 4. Acceptance and payout
 
